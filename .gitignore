@@ -1,0 +1,18 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# IDE & Editor folders
+.vscode/
+.idea/
+
+# Environment variables & secrets
+.env
+.env.local
+
+# Dependencies & Build outputs
+node_modules/
+dist/
+build/
+__pycache__/
+*.log
