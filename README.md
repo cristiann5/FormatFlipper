@@ -15,4 +15,4 @@ FormatFlipper is an Open-Source File Format Converter written in Python. It can 
 
 ### Notes from Dev:
 
-Hello! I'll try to add more formats and also try to fix the MacOS Glitch. Anyway if you want to see my personal website [Click Here](https://cristiann5.pages.dev) and if you want to see my QR Code Generator (RootyQR) [Click Here](https.//rootyqr.pages.dev)
+Hello! I'll try to add more formats and also try to fix the MacOS Glitch. Anyway if you want to see my personal website [Click Here](https://cristiann5.pages.dev) and if you want to see my QR Code Generator (RootyQR) [Click Here](https://rootyqr.pages.dev)
